@@ -1,11 +1,11 @@
 ! ----------  About ----------
-! Version: 2026.11.28.1255
+! Version: 2026.11.29.1206
 ! Title: Yuusei
-! Last modified: 28-11-2026
+! Last modified: 29-11-2026
 ! RenjiYuusei Adblock filter
 ! Copyright: Yuusei
 ! Homepage: https://github.com/RenjiYuusei/Adblock
-! Checksum: 7a450c67571846db2d402eed1e0a2077a32ae5fd1593ee3a2c10ac158f244387
+! Checksum: 78c2ae30ac79282cdac84e0b970bfc4be7f41bb3da1b67b0156ad3efa2259999
 ! License: GPLv3 (https://spdx.org/licenses/GPL-3.0-only.html)
 ! ----------  Yuusei  ----------
 anonyviet.com###sp-wrapper-hovering
@@ -667,6 +667,8 @@ javtiful.com###latest-censored-videos>.row>div.pb-3.col:nth-of-type(1)
 javtopxx2.com###fbox-background
 javtopxx2.com##.logo-player
 javtopxx2.com##.sticky_bottom
+jhutechstore.com###popup-ad-box
+jhutechstore.com##.banner-ad
 kenh14.vn##.ads-sponsor
 kenh14.vn##.khw-adk14-wrapper
 keoso.me##.banner_list
@@ -849,21 +851,21 @@ rakhoizbk.cc##.btn-odds
 rakhoizbk.cc##.footer-banner
 rakhoizbk.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
-rophim10.fit##.adserver
-rophim10.fit##.mt-3.topics-line.topics-grid.topics-list
+rophim10.art##.adserver
+rophim10.art##.mt-3.topics-line.topics-grid.topics-list
 rophimz.ad,mamphim.space,rophim1.space##.sspp-area
 rophimz.ad,motphimz.to,phimmoic.vc##+js(aeld, click, ads)
-rphang.fund###aboveFirstPost
-rphang.fund##.bbMediaWrapper-inner>.samCodeUnit
-rphang.fund##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
-rphang.fund##.p-body-pageContent>.samCodeUnit
-rphang.fund##.p-footer
-rphang.fund##.samVideoOverlay
-rphang.fund##.topmobileads
-rphang.fund##body>.samCodeUnit
-rphang.fund##div.samCodeUnit[data-position="footer_fixed"]
-rphang.fund##div.samItem:has(video.topmobileads)
-rphang.fund,misskon.com##+js(acs, document.querySelectorAll, popMagic)
+rphang.land###aboveFirstPost
+rphang.land##.bbMediaWrapper-inner>.samCodeUnit
+rphang.land##.js-replyNewMessageContainer.block-body>div.samCodeUnit>.samItem
+rphang.land##.p-body-pageContent>.samCodeUnit
+rphang.land##.p-footer
+rphang.land##.samVideoOverlay
+rphang.land##.topmobileads
+rphang.land##body>.samCodeUnit
+rphang.land##div.samCodeUnit[data-position="footer_fixed"]
+rphang.land##div.samItem:has(video.topmobileads)
+rphang.land,misskon.com##+js(acs, document.querySelectorAll, popMagic)
 sachmoi.net##.boxzilla-bottom-right-container
 sachmoi.net##[href^="https://gotrackecom.info"]
 saostar.vn###mobi-top
@@ -920,8 +922,6 @@ thefaplive.com###popup_fi
 thefaplive.com###wap_bottombanner
 thefaplive.com##.hidden-md.right.col-3
 thefaplive.com##body>.container>div
-theperfecttooltribute.com###popup-ad-box
-theperfecttooltribute.com##.banner-ad
 thethao1.mannhan24.pro###hots-btn
 thethao1.mannhan24.pro##.bn-popup-bottom-sdwdwxw
 thethao1.mannhan24.pro##[href="/top-nha-cai.html"]
@@ -958,7 +958,7 @@ tinmoi.vn###pc-top
 tinmoi.vn,docnhanh.vn##.ads-position
 tinnhanhchungkhoan.vn,tienphong.vn##.fyi
 tinxe.vn##.box-bound-midd-middetail.box-bound-midd
-tophim.pics##+js(aeld, click, pop)
+tophim.hair##+js(aeld, click, pop)
 toquoc.vn,baoxaydung.vn,tienphong.vn,taichinhdoanhnghiep.net.vn,coiphim.art,ghienphimz.ink,nettruyenar.com##.banner
 tram3d.com##+js(acs, document.createElement, ;break;case)
 tram3d.mom##+js(acs, setTimeout, appendChild)
@@ -1170,7 +1170,7 @@ zpic.org##.ad-banner
 ||adpia.vn^$third-party
 ||ads*.autodaily.vn
 ||ads-cdn.fptplay.net^
-||ads.bizwd.net^$image,domain=theperfecttooltribute.com
+||ads.bizwd.net^$image,domain=jhutechstore.com
 ||ads.mxhnkn.pro^
 ||ads.nghenhinvietnam.vn^$domain=nghenhinvietnam.vn
 ||ads.starzd.online^
@@ -1361,7 +1361,7 @@ zpic.org##.ad-banner
 ||pub.akadigital.vn^
 ||pub.lavamedia.vn^
 ||pub.lavanetwork.net^$third-party
-||q3ei4f.rophim10.fit^
+||q3ei4f.rophim10.art^
 ||qc.coccoc.com^$third-party
 ||qc.violet.vn^
 ||qmanga.art/banner_image/$image
@@ -1373,7 +1373,7 @@ zpic.org##.ad-banner
 ||realclick.vn^$third-party
 ||rophim1.space^*.gif$~third-party
 ||rophimz.ad^*.gif,~third-party
-||rphang.fund^*.gif
+||rphang.land^*.gif
 ||run.vn/widget$script,~third-party
 ||s.lazada.vn^$popup,domain=chillphimmoizz.org
 ||sayhentai.cx/assets/js/ads.js
@@ -1414,7 +1414,7 @@ zpic.org##.ad-banner
 ||tinmoi.vn/?mod=ajax&act=getAds
 ||tinxe.vn/Banner/LoadBanner$xmlhttprequest
 ||tinxe.vn/bn-campaign-for-iframe$subdocument,~third-party
-||tophim.pics^*.gif$image,~third-party
+||tophim.hair^*.gif$image,~third-party
 ||traderviet.tv/data/siropu/am/user/$image
 ||tructiep.vn/website/adv/
 ||truyenqqko.com/api/widget/data$xmlhttprequest
