@@ -2,10 +2,10 @@
 
 **Bộ lọc quảng cáo đơn giản, hiệu quả, tối ưu cho người Việt.**
 
-- **Phiên bản**: 2026.12.07.1246
-- **Số lượng quy tắc**: 2526
-- **Cập nhật lần cuối**: 07-12-2026
-- **Checksum**: `f7be5b5855eef673f67fce84a0c73d177aff898fb512c2251c4b147763bdb69b`
+- **Phiên bản**: 2026.12.08.1627
+- **Số lượng quy tắc**: 2521
+- **Cập nhật lần cuối**: 08-12-2026
+- **Checksum**: `35a6f796558b543407739f7c69ea1c1b1c7e86c84ebb0b9fe86e1b3391f8dd03`
 
 ## 🚀 Cài Đặt
 
