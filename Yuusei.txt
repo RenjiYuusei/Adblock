@@ -1,11 +1,11 @@
 ! ----------  About ----------
-! Version: 2026.12.22.1211
+! Version: 2026.12.23.1128
 ! Title: Yuusei
-! Last modified: 22-12-2026
+! Last modified: 23-12-2026
 ! RenjiYuusei Adblock filter
 ! Copyright: Yuusei
 ! Homepage: https://github.com/RenjiYuusei/Adblock
-! Checksum: 6e0b436f923dd2e6508fc6bc0634ef38cda182d4951b035c9acd852567255433
+! Checksum: 4cbe18e403c7fa39b54c78e33566d53428f2bc5fa18680471ed980298a90f8cf
 ! License: GPLv3 (https://spdx.org/licenses/GPL-3.0-only.html)
 ! ----------  Yuusei  ----------
 anonyviet.com###sp-wrapper-hovering
