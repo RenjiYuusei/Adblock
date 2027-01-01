@@ -1,11 +1,11 @@
 ! ----------  About ----------
-! Version: 2026.12.31.1144
+! Version: 2027.01.01.1159
 ! Title: Yuusei
-! Last modified: 31-12-2026
+! Last modified: 01-01-2027
 ! RenjiYuusei Adblock filter
 ! Copyright: Yuusei
 ! Homepage: https://github.com/RenjiYuusei/Adblock
-! Checksum: 1dee246b7c78af400803e1586227e406a381d78b81a28d90892e61f63d52ca63
+! Checksum: a8d726736975c36b60b9a1748ac0b712968401cb20921bac49fb50547f050b87
 ! License: GPLv3 (https://spdx.org/licenses/GPL-3.0-only.html)
 ! ----------  Yuusei  ----------
 anonyviet.com###sp-wrapper-hovering
@@ -377,6 +377,7 @@ $popup,domain=truyenfull.live
 @@||idpvn.com$generichide
 @@||imasdk.googleapis.com^$script,xmlhttprequest,domain=vieon.vn|fptplay.vn|24h.com.vn|game24h.vn|sctvonline.vn|danet.vn|vtvgo.vn|toku.strp2p.com
 @@||itudong.com$generichide
+@@||js.aiservice.vn/rec/thanhnien_web_boxtest_4.js$domain=thanhnien.vn
 @@||js.aiservice.vn/rec/tto_home_stream1.js$domain=tuoitre.vn
 @@||jsc.adskeeper.co.uk^$script,domain=ios.codevn.net
 @@||laodong.vn$generichide
